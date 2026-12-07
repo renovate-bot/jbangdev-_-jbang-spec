@@ -1,5 +1,5 @@
 Name:       jbang
-Version:    0.144.0
+Version:    0.145.0
 Release:    1%{?dist}
 Summary:    Unleash the power of Java
 
